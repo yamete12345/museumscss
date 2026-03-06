@@ -1,0 +1,53 @@
+.footer {
+    background-color: #222;
+    color: #ccc;
+    padding: $gap-lg 0 $gap-md;
+
+    &__container {
+        display: flex;
+        flex-direction: column;
+        gap: $gap-lg;
+
+        @include respond-to($bp-md) {
+            flex-direction: row;
+            justify-content: space-between;
+        }
+    }
+
+    &__column {
+        flex: 1;
+    }
+
+    &__title {
+        color: $color-white;
+        font-family: $font-title;
+        margin-bottom: $gap-md;
+        font-size: 1.25rem;
+    }
+
+    &__links {
+        list-style: none;
+
+        li {
+            margin-bottom: $gap-sm;
+        }
+
+        a {
+            color: #ccc;
+            text-decoration: none;
+
+            &:hover,
+            &:focus {
+                color: $color-accent;
+            }
+        }
+    }
+
+    &__bottom {
+        text-align: center;
+        margin-top: $gap-xl;
+        padding-top: $gap-md;
+        border-top: 1px solid #444;
+        font-size: 0.9rem;
+    }
+}

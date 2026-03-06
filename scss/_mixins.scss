@@ -1,0 +1,32 @@
+@mixin respond-to($bp) {
+    @media (min-width: $bp) {
+        @content;
+    }
+}
+
+@mixin button-variant($bg-color, $text-color, $hover-bg) {
+    background-color: $bg-color;
+    color: $text-color;
+    border: 1px solid $bg-color;
+
+    &:hover,
+    &:focus {
+        background-color: $hover-bg;
+        border-color: $hover-bg;
+        color: #fff;
+        cursor: pointer;
+    }
+}
+
+@mixin button-outline($border-color, $text-color, $hover-bg, $hover-text) {
+    background-color: transparent;
+    color: $text-color;
+    border: 1px solid $border-color;
+
+    &:hover,
+    &:focus {
+        background-color: $hover-bg;
+        color: $hover-text;
+        cursor: pointer;
+    }
+}

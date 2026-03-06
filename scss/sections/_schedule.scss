@@ -1,0 +1,32 @@
+.schedule {
+    &__table-wrapper {
+        overflow-x: auto;
+    }
+
+    &__table {
+        width: 100%;
+        border-collapse: collapse;
+        min-width: 600px;
+
+        th,
+        td {
+            padding: $gap-md;
+            text-align: left;
+            border-bottom: 1px solid $color-border;
+        }
+
+        th {
+            background-color: $color-primary;
+            color: $color-white;
+            font-family: $font-title;
+        }
+
+        tr:nth-child(even) {
+            background-color: rgba(0, 0, 0, 0.02);
+        }
+
+        tr:hover {
+            background-color: rgba(212, 175, 55, 0.1); // subtle gold hover
+        }
+    }
+}

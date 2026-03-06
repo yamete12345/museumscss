@@ -1,0 +1,56 @@
+.tickets {
+    background-color: #fcfcfc;
+
+    // Grade 5: BEM structure
+    &__wrapper {
+        display: flex;
+        flex-direction: column;
+        gap: $gap-md;
+        justify-content: center;
+
+        @include respond-to($bp-md) {
+            flex-direction: row;
+        }
+    }
+}
+
+.ticket-pass {
+    background-color: $color-white;
+    border: 2px solid $color-border;
+    border-radius: $radius-md;
+    padding: $gap-lg;
+    text-align: center;
+    flex: 1;
+    max-width: 350px;
+    margin: 0 auto;
+    width: 100%;
+
+    // Changing state on hover
+    &:hover {
+        border-color: $color-primary;
+    }
+
+    &__type {
+        font-size: 1.5rem;
+        font-family: $font-title;
+        margin-bottom: $gap-sm;
+    }
+
+    &__price {
+        font-size: 2.5rem;
+        color: $color-accent;
+        font-weight: bold;
+        margin-bottom: $gap-md;
+    }
+
+    &__feature-list {
+        list-style: none;
+        margin-bottom: $gap-lg;
+    }
+
+    &__feature {
+        margin-bottom: $gap-sm;
+        color: $color-text-muted;
+    }
+
+}

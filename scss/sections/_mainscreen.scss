@@ -1,0 +1,36 @@
+.mainscreen {
+    background-color: $color-primary;
+    color: $color-white;
+    position: relative;
+    padding: $gap-xl * 2 0;
+    text-align: center;
+
+    &__content {
+        max-width: 800px;
+        margin: 0 auto;
+    }
+
+    &__title {
+        color: $color-white;
+        font-size: 3rem;
+        margin-bottom: $gap-md;
+    }
+
+    &__subtitle {
+        font-size: 1.25rem;
+        margin-bottom: $gap-lg;
+        opacity: 0.9;
+    }
+
+    &__actions {
+        display: flex;
+        justify-content: center;
+        gap: $gap-md;
+        flex-wrap: wrap;
+    }
+
+    // Special contrast button for dark background
+    .btn--white {
+        @include button-variant($color-white, $color-primary, #f0f0f0);
+    }
+}

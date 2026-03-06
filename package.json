@@ -1,0 +1,12 @@
+{
+  "name": "scss-museum",
+  "version": "1.0.0",
+  "description": "Museum website for SCSS assignment",
+  "main": "index.js",
+  "scripts": {
+    "watch": "sass --watch scss/styles.scss css/styles.css"
+  },
+  "dependencies": {
+    "sass": "^1.71.1"
+  }
+}

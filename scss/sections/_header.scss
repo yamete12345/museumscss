@@ -1,0 +1,46 @@
+.header {
+    background-color: $color-white;
+    padding: $gap-md 0;
+    border-bottom: 1px solid $color-border;
+
+    &__container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: $gap-md;
+
+        @include respond-to($bp-md) {
+            flex-direction: row;
+            justify-content: space-between;
+        }
+    }
+
+    &__logo {
+        font-family: $font-title;
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: $color-primary;
+        text-decoration: none;
+
+        &:hover {
+            opacity: 0.8;
+        }
+    }
+
+    &__nav {
+        display: flex;
+        gap: $gap-md;
+        list-style: none;
+
+        &-link {
+            text-decoration: none;
+            color: $color-text;
+            font-weight: 500;
+
+            &:hover,
+            &:focus {
+                color: $color-accent;
+            }
+        }
+    }
+}

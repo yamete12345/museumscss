@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Национальный Музей Искусств</title>
+    <link rel="stylesheet" href="css/styles.css?v=2">
+</head>
+
+<body>
+
+    <!-- SECTION 1: HEADER -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="#" class="header__logo">Музей Искусств</a>
+            <ul class="header__nav">
+                <li><a href="#exhibitions" class="header__nav-link">Выставки</a></li>
+                <li><a href="#tickets" class="header__nav-link">Билеты</a></li>
+                <li><a href="#schedule" class="header__nav-link">Расписание</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- SECTION 2: MAINSCREEN -->
+    <section class="mainscreen">
+        <div class="container mainscreen__content">
+            <h1 class="mainscreen__title">Погрузитесь в мир искусства</h1>
+            <p class="mainscreen__subtitle">Откройте для себя новые выставки, классику и современное искусство в нашем
+                национальном музее.</p>
+            <div class="mainscreen__actions">
+                <a href="#tickets" class="btn btn--white">Купить билет</a>
+                <a href="#exhibitions" class="btn btn--outline" style="color: white; border-color: white;">Узнать
+                    больше</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: EXHIBITIONS -->
+    <section id="exhibitions" class="section exhibitions">
+        <div class="container">
+            <h2 class="section__title">Текущие выставки</h2>
+
+            <!-- Grid Layout + BEM (exhibition-card) -->
+            <div class="exhibitions__grid">
+
+                <article class="exhibition-card">
+                    <img src="img/renaissance.jpg" alt="Ренессанс" class="exhibition-card__image">
+                    <div class="exhibition-card__content">
+                        <h3 class="exhibition-card__title">Эпоха Возрождения</h3>
+                        <p class="exhibition-card__date">10 марта – 15 мая</p>
+                        <p class="exhibition-card__desc">Шедевры итальянских мастеров 15-го века.</p>
+                        <br>
+                        <a href="#" class="btn btn--outline">Подробнее</a>
+                    </div>
+                </article>
+
+                <article class="exhibition-card exhibition-card--featured">
+                    <img src="img/modern.jpg" alt="Модерн" class="exhibition-card__image">
+                    <div class="exhibition-card__content">
+                        <h3 class="exhibition-card__title">Искусство Модерна</h3>
+                        <p class="exhibition-card__date">Постоянная экспозиция</p>
+                        <p class="exhibition-card__desc">Свежий взгляд на привычные вещи через призму современных
+                            художников.</p>
+                        <br>
+                        <a href="#" class="btn btn--primary">Подробнее</a>
+                    </div>
+                </article>
+
+                <article class="exhibition-card">
+                    <img src="img/egypt.png" alt="Египет" class="exhibition-card__image">
+                    <div class="exhibition-card__content">
+                        <h3 class="exhibition-card__title">Тайны Египта</h3>
+                        <p class="exhibition-card__date">С 1 июня</p>
+                        <p class="exhibition-card__desc">Уникальная коллекция артефактов из гробниц фараонов.</p>
+                        <br>
+                        <a href="#" class="btn btn--outline">Подробнее</a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: TICKETS -->
+    <section id="tickets" class="section tickets">
+        <div class="container">
+            <h2 class="section__title">Билеты</h2>
+
+            <!-- Flexbox Layout + BEM (ticket-pass) -->
+            <div class="tickets__wrapper">
+
+                <div class="ticket-pass">
+                    <h3 class="ticket-pass__type">Стандартный</h3>
+                    <div class="ticket-pass__price">500 ₽</div>
+                    <ul class="ticket-pass__feature-list">
+                        <li class="ticket-pass__feature">Вход на постоянную экспозицию</li>
+                        <li class="ticket-pass__feature">Аудиогид за доп. плату</li>
+                        <li class="ticket-pass__feature">Без экскурсовода</li>
+                    </ul>
+                    <a href="#" class="btn btn--outline">Выбрать</a>
+                </div>
+
+                <div class="ticket-pass">
+                    <h3 class="ticket-pass__type">Премиум</h3>
+                    <div class="ticket-pass__price">1500 ₽</div>
+                    <ul class="ticket-pass__feature-list">
+                        <li class="ticket-pass__feature">Вход на все выставки</li>
+                        <li class="ticket-pass__feature">Бесплатный аудиогид</li>
+                        <li class="ticket-pass__feature">Групповая экскурсия включена</li>
+                    </ul>
+                    <a href="#" class="btn btn--outline">Купить премиум</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: SCHEDULE -->
+    <section id="schedule" class="section schedule">
+        <div class="container">
+            <h2 class="section__title">Расписание работы</h2>
+
+            <div class="schedule__table-wrapper">
+                <table class="schedule__table">
+                    <thead>
+                        <tr>
+                            <th>День недели</th>
+                            <th>Часы работы</th>
+                            <th>Экскурсии</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Понедельник</td>
+                            <td>Выходной</td>
+                            <td>-</td>
+                        </tr>
+                        <tr>
+                            <td>Вторник - Пятница</td>
+                            <td>10:00 - 20:00</td>
+                            <td>12:00, 15:00, 18:00</td>
+                        </tr>
+                        <tr>
+                            <td>Суббота - Воскресенье</td>
+                            <td>10:00 - 21:00</td>
+                            <td>Каждый час (с 11:00)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: FOOTER -->
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__column">
+                <h3 class="footer__title">Национальный Музей Искусств</h3>
+                <p>Сохраняем историю и искусство для будущих поколений.</p>
+            </div>
+
+            <div class="footer__column">
+                <h3 class="footer__title">Ссылки</h3>
+                <ul class="footer__links">
+                    <li><a href="#exhibitions">Выставки</a></li>
+                    <li><a href="#tickets">Билеты</a></li>
+                    <li><a href="#schedule">Расписание</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__column">
+                <h3 class="footer__title">Контакты</h3>
+                <ul class="footer__links">
+                    <li>Email: info@museum.ru</li>
+                    <li>Тел: +7 (999) 123-45-67</li>
+                    <li>Адрес: г. Москва, Арт-проспект, 1</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer__bottom">
+            <p>&copy; 2026 Национальный Музей Искусств. Все права защищены.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
